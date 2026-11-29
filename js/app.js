@@ -147,9 +147,9 @@ const defaultSuppliers = [
     }
 ];
 
-// ==========================================
+
 // STORAGE HELPERS
-// ==========================================
+
 function loadProducts() {
     const saved = localStorage.getItem(STORAGE_KEY);
     if (saved) {
@@ -222,9 +222,9 @@ function syncAllViews() {
     renderSuppliers();
 }
 
-// ==========================================
+
 // INVENTORY RENDER & CRUD
-// ==========================================
+
 function renderProducts() {
     const container =
         document.getElementById("inventory-container") ||
@@ -370,9 +370,8 @@ function deleteProduct(event) {
     if (fileInput) fileInput.value = "";
 }
 
-// ==========================================
 // POS SEARCH, CART & CHECKOUT
-// ==========================================
+
 function searchProduct(event) {
     if (event) event.preventDefault();
 
@@ -603,9 +602,9 @@ function downloadBillPDF() {
     printWindow.document.close();
 }
 
-// ==========================================
+
 // OVERVIEW DASHBOARD LIVE RENDER
-// ==========================================
+
 function renderOverview() {
     const revenueEl = document.getElementById("kpi-revenue");
     const revenueSubEl = document.getElementById("kpi-revenue-sub");
@@ -759,9 +758,9 @@ function renderOverview() {
     }
 }
 
-// ==========================================
+
 // REPORTS LIVE CALCULATION & EXPORT
-// ==========================================
+
 function renderReports() {
     const revenueEl = document.getElementById("rep-total-revenue");
     if (!revenueEl) return;
@@ -953,9 +952,9 @@ function exportReportsCSV() {
     document.body.removeChild(link);
 }
 
-// ==========================================
+
 // SUPPLIERS DIRECTORY & CRUD
-// ==========================================
+
 function parseLeadDays(leadStr) {
     const matches = String(leadStr || "").match(/\d+/g);
     if (!matches || matches.length === 0) return null;

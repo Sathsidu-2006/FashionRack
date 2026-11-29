@@ -1107,9 +1107,9 @@ function saveSupplierFromForm(event) {
     document.getElementById("supplier-form")?.reset();
 }
 
-// ==========================================
+
 // GLOBAL EXPORTS & EVENT LISTENERS
-// ==========================================
+
 window.addProduct = addProduct;
 window.updateProduct = updateProduct;
 window.deleteProduct = deleteProduct;
